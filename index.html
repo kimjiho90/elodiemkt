@@ -683,7 +683,7 @@ document.getElementById('st-xmax').innerHTML=mx('x');document.getElementById('st
 
 // 노출 순서: 마케팅 사례 게시물을 먼저(사례별 반응 좋은 순으로 번갈아, X와 숏폼 섞어서) → 나머지는 조회수 순
 const ORDER=(()=>{
-  const bySlug={};CASES.forEach(r=>{(bySlug[r[10]]=bySlug[r[10]]||[]).push(r)});
+  const bySlug={};CASES.forEach(r=>{(bySlug[r[3]]=bySlug[r[3]]||[]).push(r)}); // 브랜드별로 묶어서 한 브랜드가 몰리지 않게
   const groups=Object.values(bySlug).map(g=>g.sort((a,b)=>toNum(b[5])-toNum(a[5]))).sort((a,b)=>toNum(b[0][5])-toNum(a[0][5]));
   const rr=t=>{const qs=groups.map(g=>g.filter(r=>r[1]===t)),out=[];let k=0;while(qs.some(q=>q.length)){const q=qs[k%qs.length];if(q.length)out.push(q.shift());k++}return out};
   const byV=(a,b)=>toNum(b[5])-toNum(a[5]);
