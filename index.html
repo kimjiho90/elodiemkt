@@ -316,6 +316,10 @@ a.copy{text-decoration:none;display:inline-block}
 .insight-link:hover{border-color:var(--accent)}
 .insight-link b{font-size:18px;font-weight:900}
 .insight-link .arr{margin-left:auto;font-size:22px;color:var(--accent-ink)}
+.insight-list{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:8px 24px}
+.insight-list a{display:block;padding:10px 4px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;border-bottom:1px solid var(--line)}
+.insight-list a:hover{color:var(--accent-ink)}
+@media(max-width:720px){.insight-list{grid-template-columns:1fr}}
 /* contact */
 .contact{background:var(--inv-bg);color:var(--inv-ink);position:relative;overflow:hidden}
 .contact::after{content:"";position:absolute;right:-10%;bottom:-40%;width:60%;aspect-ratio:1;border-radius:50%;background:var(--grad);opacity:.22;filter:blur(80px);pointer-events:none}
@@ -518,7 +522,13 @@ footer .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap
 
 
   <section class="insight-strip" aria-label="마케팅 인사이트">
-    <div class="wrap"><a class="insight-link" href="/insight/"><span class="eyebrow">Insight</span><b>마케팅 인사이트</b><span class="arr">→</span></a></div>
+    <div class="wrap"><a class="insight-link" href="/insight/"><span class="eyebrow">Insight</span><b>마케팅 인사이트</b><span class="arr">→</span></a>
+      <ul class="insight-list">
+        <li><a href="/insight/platform-promotion-x/">지그재그·무신사·올리브영 기획전, X(트위터)로 알리는 법</a></li>
+        <li><a href="/insight/influencer-seeding/">인플루언서 시딩이란? 뜻부터 X·숏폼 시딩 진행 방법까지</a></li>
+        <li><a href="/insight/twitter-influencer-marketing/">트위터 인플루언서 마케팅, 진행 전에 알아야 할 5가지</a></li>
+        <li><a href="/insight/shortform-influencer-marketing/">숏폼 인플루언서 마케팅, 진행 전에 체크할 5가지</a></li>
+      </ul></div>
   </section>
 
   <section class="sec contact" id="contact">
