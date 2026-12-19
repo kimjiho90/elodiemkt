@@ -14,7 +14,7 @@
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>엘로디 마케팅 사례 | X(트위터)·숏폼 인플루언서 마케팅</title>
+<title>엘로디 마케팅 사례 | 뷰티·패션 등 X(트위터)·숏폼 인플루언서 마케팅</title>
 <meta name="description" content="엘로디가 직접 진행한 X(트위터)·숏폼 인플루언서 마케팅 사례입니다. 뷰티·패션 브랜드의 트위터 마케팅 진행 방식과 결과를 확인하세요.">
 <link rel="canonical" href="https://elodiemkt.kr/work/">
 <meta property="og:type" content="website">
@@ -110,6 +110,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .foot .hw{justify-content:space-between;flex-wrap:wrap;gap:8px 24px;padding-block:24px}
 .foot a{color:inherit}
 .biz{display:flex;flex-wrap:wrap;gap:2px 14px}
+.ind{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 14px}.ind button{font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}.ind button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"엘로디마케팅","item":"https://elodiemkt.kr/"},{"@type":"ListItem","position":2,"name":"마케팅 사례"}]}</script>
 </head>
@@ -117,7 +118,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 <header class="top"><div class="hw">
   <a class="logo" href="/">ELODIE <span>MKT</span></a>
   <nav aria-label="메인 메뉴">
-    <a href="/#about">회사소개</a><a href="/#service">서비스</a><a href="/#process">진행 과정</a><a href="/#reference">레퍼런스</a><a href="/work/" aria-current="page">마케팅 사례</a><a href="/insight/">마케팅 인사이트</a>
+    <a href="/#service">서비스</a><a href="/x-ads/">X 광고</a><a href="/work/" aria-current="page">마케팅 사례</a><a href="/insight/">인사이트</a>
   </nav>
   <a class="hbtn" href="/#contact">광고 문의</a>
 </div></header>
@@ -127,9 +128,17 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 <div class="wrap">
   <div class="eyebrow">WORK</div>
   <h1>엘로디 마케팅 사례</h1>
-  <p class="sub">엘로디가 직접 섭외하고 진행한 캠페인입니다. 사례를 누르면 진행 방식과 결과를 자세히 볼 수 있어요. X(트위터) 광고 진행 방식은 <a href="/x-ads/">X 광고 대행</a>에서 볼 수 있습니다.</p>
+  <p class="sub">엘로디가 직접 섭외하고 진행한 캠페인입니다. 업종별로 진행 방식과 결과를 볼 수 있어요. X(트위터) 광고 진행 방식은 <a href="/x-ads/">X 광고 대행</a>에서 볼 수 있습니다.</p>
 
+  <div class="ind" role="tablist" aria-label="업종">
+    <button type="button" class="on" data-f="">전체</button><button type="button" data-f="뷰티">뷰티</button><button type="button" data-f="패션">패션</button><button type="button" data-f="리빙·가전">리빙·가전</button>
+  </div>
   <div class="cases">
+  <a class="case" href="/work/ootd-daiso-patch-x/">
+    <img src="/work/ootd-daiso-patch-x/x-01.webp" alt="" width="96" height="96" loading="lazy">
+    <div><span class="eyebrow">엘로디 진행</span><b>다이소 트러블 패치 X(트위터) 뷰티 마케팅 사례, 리뷰·RT 이벤트</b><span class="cs">뷰티 · X 인플루언서 7건 · 노출 8.5만</span></div>
+    <span class="arr">→</span>
+  </a>
   <a class="case" href="/work/lip-plumper-color-wand-x/">
     <img src="/work/lip-plumper-color-wand-x/x-01.webp" alt="" width="96" height="96" loading="lazy">
     <div><span class="eyebrow">엘로디 진행</span><b>올리브영·무신사 색조 화장품 X(트위터) RT 이벤트 사례</b><span class="cs">뷰티 · X 인플루언서 6건 · 조회수 15.4만</span></div>
@@ -204,5 +213,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 
 
+<script>document.querySelectorAll('.ind button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.ind button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;document.querySelectorAll('.cases .case').forEach(c=>{const k=(c.querySelector('.cs')||{}).textContent||'';c.style.display=!f||k.startsWith(f)?'':'none'})})</script>
 </body>
 </html>
